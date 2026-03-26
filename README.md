@@ -5,7 +5,7 @@ This project is a Python-based Restaurant Order Management System built using co
 
 ---
 
-## 🚀 Features Implemented
+## Features Implemented
 
 ### Task 1: Explore the Menu
 - Display menu grouped by category (Starters, Mains, Desserts)
@@ -50,7 +50,7 @@ This project is a Python-based Restaurant Order Management System built using co
 
 ---
 
-## 📁 Project Structure  
+##  Project Structure  
 
 ## How to Run
 
